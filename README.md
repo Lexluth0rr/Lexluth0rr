@@ -2,13 +2,15 @@
 
 > **Tinta, código y circuitos abiertos.**  
 > Construyo herramientas **100% open-source**, locales y de **coste cero** para que la tecnología sea accesible para todo el mundo.
+>
+> *Ink, code, and open circuits. I build **100% open-source**, local-first, **zero-cost** tools to make technology accessible for everyone.*
 
 ---
+
+## 🇪🇸 Español
 
 ### ⚡ Mi entorno de taller
 🐧 **Fedora Linux** · 🐚 **Bash** · 🐍 **Python** · 📦 **Podman** · 🧊 **Blender** · 🎨 **Ilustración & 3D**
-
----
 
 ### 🕹️ Ecosistema de proyectos
 
@@ -20,14 +22,10 @@
 | 🤖 **agente-fedora** | Asistente local en Bash y Python con memoria episódica filtrada por humano. | [Ver código](https://github.com/Lexluth0rr/agente-fedora) |
 | 🔗 **NEXO** | Proyecto integrado dentro de mi ecosistema de herramientas accesibles. | [Abrir web](https://accesiblecheck.netlify.app/) |
 
----
-
 ### 🛠️ En construcción ahora mismo
 * 🏛️ **Fachada de la Universidad de Salamanca en 3D:** entorno web interactivo y accesible con **Blender + Python + Three.js**.
 * 📚 **Bases desde cero:** reforzando **Bash, Python, Git y contenedores** en LabEx.io.
 * 🖋️ **Laboratorio visual:** ilustración en tinta, máscaras simétricas y arte sin rostro en **`@noplayer.art`**.
-
----
 
 ### 🧭 Principios de diseño
 * 🔓 **Software libre:** cero cajas negras y cero suscripciones obligatorias.
@@ -36,13 +34,41 @@
 
 ---
 
-### 📬 Contacto y redes
-* 📧 **Correo:** lesliev.cardona@gmail.com
+## 🇬🇧 English
+
+### ⚡ My workshop stack
+🐧 **Fedora Linux** · 🐚 **Bash** · 🐍 **Python** · 📦 **Podman** · 🧊 **Blender** · 🎨 **Illustration & 3D**
+
+### 🕹️ Project ecosystem
+
+| Project | What circuit does it solve? | Link |
+| :--- | :--- | :--- |
+| ✨ **PromptClaro** | Turns natural language into structured *prompts* locally (zero paid APIs). | [Open web](https://lexluth0rr.github.io/promptclaro/) |
+| ♿ **AccesibleCheck** | Browser extension that audits web accessibility (WCAG 2.1/2.2) and exports local PDF reports. | [Open web](https://accesiblecheck.netlify.app/) |
+| 🌍 **agente-publico** | Educational AI tutor built with Python and Podman containers, across languages and levels. | [Open web](https://agente-publico.onrender.com/) |
+| 🤖 **agente-fedora** | Local Bash and Python assistant with human-filtered episodic memory. | [View code](https://github.com/Lexluth0rr/agente-fedora) |
+| 🔗 **NEXO** | Project integrated within my accessible tools ecosystem. | [Open web](https://accesiblecheck.netlify.app/) |
+
+### 🛠️ Currently building
+* 🏛️ **University of Salamanca 3D Façade:** interactive and accessible web environment with **Blender + Python + Three.js**.
+* 📚 **Core fundamentals:** strengthening **Bash, Python, Git, and containers** on LabEx.io.
+* 🖋️ **Visual lab:** ink illustration, symmetrical masks, and faceless art at **`@noplayer.art`**.
+
+### 🧭 Design principles
+* 🔓 **Open-source:** no black boxes and no mandatory subscriptions.
+* 🌐 **Accessibility first:** keyboard navigation, high contrast, and clear text.
+* 🔒 **Local-first whenever possible:** better privacy and lower resource usage.
+
+---
+
+### 📬 Contacto y redes / Contact & links
+* 📧 **Email:** lesliev.cardona@gmail.com
 * 💼 **LinkedIn:** [linkedin.com/in/lesliemunozcardona](https://www.linkedin.com/in/lesliemunozcardona)
-* 📸 **Instagram (arte & proceso):** [@noplayer.art](https://www.instagram.com/noplayer.art/)
+* 📸 **Instagram (arte & proceso / art & process):** [@noplayer.art](https://www.instagram.com/noplayer.art/)
 
 ---
 
 <p align="center">
-  <em>Hecho con tinta digital, terminal abierta y café ☕ — sin perder el control del cuadro eléctrico.</em>
+  <em>Hecho con tinta digital, terminal abierta y café ☕ — sin perder el control del cuadro eléctrico.<br>
+  Made with digital ink, an open terminal, and coffee ☕ — keeping control of the electrical panel.</em>
 </p>
