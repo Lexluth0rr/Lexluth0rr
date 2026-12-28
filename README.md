@@ -1,5 +1,12 @@
 # 👾 Noplayer · Leslie Muñoz Cardona
-
+<p align="left">
+  <img src="https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white" alt="Fedora Linux" />
+  <img src="https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnu-bash&logoColor=4EAA25" alt="Bash" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Podman-892CA0?style=flat-square&logo=podman&logoColor=white" alt="Podman" />
+  <img src="https://img.shields.io/badge/Open--Source-00C853?style=flat-square" alt="100% Open Source" />
+  <img src="https://img.shields.io/badge/Accesibilidad-WCAG_2.1%2F2.2-FF00A0?style=flat-square" alt="Accesibilidad WCAG" />
+</p>
 > **Tinta, código y circuitos abiertos.**  
 > Construyo herramientas **100% open-source**, locales y de **coste cero** para que la tecnología sea accesible para todo el mundo.
 >
